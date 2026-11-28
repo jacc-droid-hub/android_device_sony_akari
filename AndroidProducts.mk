@@ -13,6 +13,16 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+# One branch builds both LineageOS 17.1 and RR-Q: offer the product whose vendor config exists.
+ifneq ($(wildcard vendor/rr/config/common_full_phone.mk),)
+PRODUCT_MAKEFILES := \
+    $(LOCAL_DIR)/rr_akari.mk
+
+COMMON_LUNCH_CHOICES := \
+    rr_akari-user \
+    rr_akari-userdebug \
+    rr_akari-eng
+else
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/lineage_akari.mk
 
@@ -20,3 +30,4 @@ COMMON_LUNCH_CHOICES := \
     lineage_akari-user \
     lineage_akari-userdebug \
     lineage_akari-eng
+endif
