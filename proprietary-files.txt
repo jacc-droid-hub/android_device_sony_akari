@@ -746,3 +746,38 @@ vendor/firmware/touch_module_id_0x21.img
 
 # WiFi
 vendor/etc/wifi/bdwlan.bin
+
+# Camera app - from H8266 52.1.A.3.137
+-system/app/CameraAddonPermission-release/CameraAddonPermission-release.apk
+-system/app/CameraCommonPermission-release/CameraCommonPermission-release.apk
+-system/app/CameraExtensionPermission-release/CameraExtensionPermission-release.apk
+-system/app/ImageProcessorPermission-release/ImageProcessorPermission-release.apk
+system/etc/permissions/com.sonymobile.camera.addon.xml
+system/etc/permissions/com.sonymobile.imageprocessor.xml
+system/framework/com.sonymobile.camera.addon_impl.jar
+system/framework/com.sonymobile.imageprocessor.bypasscamera_impl.jar
+-system/priv-app/ArtFilterCamera-xxhdpi-release/ArtFilterCamera-xxhdpi-release.apk
+-system/priv-app/CameraCommon/CameraCommon.apk
+-system/priv-app/CameraPanorama-release/CameraPanorama-release.apk
+-system/priv-app/SemcCameraUI-xxhdpi-release/SemcCameraUI-xxhdpi-release.apk
+-system/priv-app/SomcMovieCreator-release/SomcMovieCreator-release.apk
+-system/priv-app/SoundPhotoCamera-xxhdpi-release/SoundPhotoCamera-xxhdpi-release.apk
+
+# Camera app: cacao service and libraries - from H8266 52.1.A.3.137
+system/bin/cacaoserver
+system/etc/init/cacaoserver.rc
+system/lib/libcacao_client.so
+system/lib/libcacao_pal.so
+system/lib/libcacao_process_ctrl_gateway.so
+system/lib/libcacao_service.so
+system/lib/vendor.somc.hardware.camera.cacao@1.0.so
+system/lib/vendor.somc.hardware.camera.cacao@2.0.so
+system/lib/vendor.somc.hardware.camera.cacao@3.0.so
+system/lib/vendor.somc.hardware.camera.cacao@3.1.so
+system/lib/vendor.somc.hardware.camera.cacao@3.2.so
+system/lib/vendor.somc.hardware.camera.device@1.0.so
+system/lib/vendor.somc.hardware.camera.provider@1.0.so
+system/lib/libimageprocessorjni.so
+system/lib64/libcacao_client.so
+system/lib64/libcacao_pal.so
+system/lib64/libimageprocessorjni.so
