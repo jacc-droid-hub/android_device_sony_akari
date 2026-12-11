@@ -1,6 +1,3 @@
-# Camera
-camera.disable_zsl_mode=1
-
 # SEMC
 ro.semc.ms_type_id=PM-1119-BV
 ro.semc.product.device=H82
