@@ -12,9 +12,6 @@ DEVICE_PATH := device/sony/akari
 # Assert
 TARGET_OTA_ASSERT_DEVICE := H8266,H8296,H8216,akari,akari_dual
 
-# Crypto
-TARGET_HW_DISK_ENCRYPTION := true
-
 # Display: 320 dpi, the same physical UI size as the XA2 at 320 and the XZ2C at 360 (about
 # 0.75 x ppi; this 5.7" 2160x1080 panel is ~424 ppi). Stock is 480.
 TARGET_SCREEN_DENSITY := 320
