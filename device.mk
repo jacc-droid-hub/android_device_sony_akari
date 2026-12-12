@@ -29,7 +29,7 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 PRODUCT_USE_VNDK_OVERRIDE := true
 
 # Inherit from tama-common
-$(call inherit-product, device/sony/tama-common/common.mk)
+$(call inherit-product, device/sony/tama-common/tama.mk)
 
 # Audio
 PRODUCT_COPY_FILES += \
