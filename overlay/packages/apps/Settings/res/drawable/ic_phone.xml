@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Xperia XZ2's front (72 x 153 mm, 5.7" 18:9 screen), for the phone
+     pictures in Resurrection tools; generated from the phone's measurements -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="720dp"
+    android:height="1530dp"
+    android:viewportWidth="720.0"
+    android:viewportHeight="1530.0">
+  <path
+      android:fillColor="#323232"
+      android:pathData="M90.0,0.0h540.0a90.0,90.0 0,0 1,90.0,90.0v1350.0a90.0,90.0 0,0 1,-90.0,90.0h-540.0a90.0,90.0 0,0 1,-90.0,-90.0v-1350.0a90.0,90.0 0,0 1,90.0,-90.0z"/>
+  <path
+      android:fillColor="#111111"
+      android:pathData="M66.3,117.5h587.5a30.0,30.0 0,0 1,30.0,30.0v1235.0a30.0,30.0 0,0 1,-30.0,30.0h-587.5a30.0,30.0 0,0 1,-30.0,-30.0v-1235.0a30.0,30.0 0,0 1,30.0,-30.0z"/>
+</vector>
